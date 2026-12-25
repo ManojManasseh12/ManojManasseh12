@@ -11,7 +11,7 @@ I build React.js applications, REST API integrations and AI-powered tools. Based
 
 ## 🚀 Featured Projects
 
--**[Cuewise](https://cuewise.manoj-builds.workers.dev)**: adaptive AI interview simulator built with FastAPI, LangGraph, Claude API, Next.js and Supabase
+- **[Cuewise](https://cuewise.manoj-builds.workers.dev)**: adaptive AI interview simulator built with FastAPI, LangGraph, Claude API, Next.js and Supabase
 - **[API Fix](https://9855525f.apifix-project.pages.dev/)**: AI-powered API error analysis using RAG and an LLM
 - **GLFunnel**: CRM/ERP frontend with role-based access (client-owned, code private)
 - **Vidhaigal School ERP**: student, staff and finance modules (client-owned, code private)
