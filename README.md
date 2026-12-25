@@ -1,34 +1,29 @@
 # Hi 👋, I'm Manoj R
 
-💻 Software Developer | React.js Developer
+**Software Developer | React.js | Exploring Generative AI**
 
-- 🔭 I’m currently working as a Software Developer
-- ⚛️ I primarily work with React.js, JavaScript, HTML, CSS, and Tailwind CSS
-- 🔗 I have hands-on experience with REST API integration and CRM/ERP applications
-- 🌱 I’m currently learning backend development with Node.js, Express.js, PostgreSQL, and MongoDB
-- 🛠️ I’m strengthening my web fundamentals and full-stack development skills
-- 🤝 I’m interested in collaborating on web development projects
-- 📫 How to reach me: manojithesh1205@gmail.com
+I build React.js applications, REST API integrations and AI-powered tools. Based in Chennai, India.
+
+- 🎓 Generative AI Intern at Dr. Reddy's Foundation (Oct 2026 – Present)
+- 💼 Previously Software Developer at GLDIGI Solutions (Jan – Sep 2026)
+- 🌱 Learning RAG, LangChain, FastAPI and Node.js
+- 🤝 Open to full-time developer roles
+
+## 🚀 Featured Projects
+
+- **[API Fix](https://9855525f.apifix-project.pages.dev/)**: AI-powered API error analysis using RAG and an LLM
+- **GLFunnel**: CRM/ERP frontend with role-based access (client-owned, code private)
+- **Vidhaigal School ERP**: student, staff and finance modules (client-owned, code private)
 
 ## 🛠️ Tech Stack
 
-### Frontend
-- React.js
-- JavaScript
-- HTML5
-- CSS3
-- Tailwind CSS
+**Frontend:** React.js, JavaScript, HTML5, CSS3, Tailwind CSS
+**Backend & APIs:** REST APIs, Axios, FastAPI, Python
+**Databases:** PostgreSQL, Supabase, MySQL, MongoDB
+**Generative AI:** LLMs, RAG, LangChain, Prompt Engineering
+**Currently learning:** Node.js, Express.js
+**Tools:** Git, GitHub, n8n, Make
 
-### Backend — Learning
-- Node.js
-- Express.js
-- REST APIs
-- PostgreSQL
-- MongoDB
-- Firebase
+## 📫 Connect
 
-### AI Tools
-- GitHub Copilot
-- Claude
-- Codex
-- AntiGravity
+[LinkedIn](https://www.linkedin.com/in/manoj-ramesh-786188283) · [Email](mailto:manojithesh1205@gmail.com)
